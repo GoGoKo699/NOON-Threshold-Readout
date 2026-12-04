@@ -33,14 +33,14 @@ $$
 P_+(D)-P_-(D)=2\eta^N\mathrm{Re}\sum_C Q_d(D\mid C)A_C.
 $$
 
-In particular, if $`V^*(N,M;\eta,d)`$ is the optimum one-shot total
+In particular, if $`V^{\ast}(N,M;\eta,d)`$ is the optimum one-shot total
 variation over the static passive interferometers and their full noisy
 records, then
 
 $$
-V^*(N,M;\eta,d)
-=\eta^N V^*(N,M;1,d)
-\le \eta^N V^*(N,M;1,0).
+V^{\ast}(N,M;\eta,d)
+=\eta^N V^{\ast}(N,M;1,d)
+\le \eta^N V^{\ast}(N,M;1,0).
 $$
 
 Equality in the first relation also holds for an individual fixed
@@ -147,7 +147,7 @@ $`(1+e^{-(N-j)/L})/2`$ is $`-(N-j)/(2L)+O((N-j)^2/L^2)`$.
 Consequently $`\log S_N=-N(N-1)/(4L)+O(N^3/L^2)`$.
 
 The dark-click contrast divided by $`\eta^N`$ is
-$`\sum_r a_N(r)(1-2d)^{L-r}`$. For $`0\le d<1/2`$ and $`L\ge N`$,
+$`\sum_r a_N(r)(1-2d)^{L-r}`$. For $`0\le d\lt 1/2`$ and $`L\ge N`$,
 it lies between $`S_N(1-2d)^L`$ and $`S_N(1-2d)^{L-N}`$.
 For $`L/N\to\infty`$, $`d=o(1)`$ and $`\eta>0`$, this gives
 
@@ -169,7 +169,7 @@ with finite $`\kappa`$. For nonzero $`\eta`$,
 
 $$
 \frac{\Delta}{\eta^N}\longrightarrow
-\exp\!\left(-\frac1{4\alpha}-2\alpha\kappa\right).
+\exp\left(-\frac1{4\alpha}-2\alpha\kappa\right).
 $$
 
 The factor $`(1-2d)^{L-R_K}`$ converges uniformly for
@@ -180,7 +180,7 @@ If $`N(1-\eta)\to\lambda\ge0`$ with finite $`\lambda`$, the full
 contrast therefore converges to
 
 $$
-\exp\!\left(-\lambda-\frac1{4\alpha}-2\alpha\kappa\right).
+\exp\left(-\lambda-\frac1{4\alpha}-2\alpha\kappa\right).
 $$
 
 In this window the midpoint bound gives $`\mu_0\to0`$.
