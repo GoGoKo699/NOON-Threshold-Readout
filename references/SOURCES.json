@@ -58,6 +58,22 @@
   },
   {
     "authors": [
+      "Marcin Kotowski",
+      "Marco Robbio",
+      "Oliver Reardon-Smith",
+      "Benoit Seron",
+      "Leonardo Novo",
+      "Ernesto F. Galvão",
+      "Michał Oszmaniec"
+    ],
+    "title": "Characterizing Photonic Partial Distinguishability Through Gram-Matrix Tomography",
+    "year": 2026,
+    "identifier": "arXiv:2610.06736v1",
+    "url": "https://arxiv.org/abs/2610.06736v1",
+    "role": "Shared Fourier reading for the sister projects. Sections II and IV give permutation weights and number-resolving readout of a cyclic shift."
+  },
+  {
+    "authors": [
       "Richard Arratia",
       "Larry Goldstein",
       "Louis Gordon"

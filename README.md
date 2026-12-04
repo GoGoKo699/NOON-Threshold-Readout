@@ -20,6 +20,8 @@ A balanced beam splitter followed by uniform fanout on **one** output arm attain
 
 The model charges every prepared copy and each measured spatial output mode or equivalent time bin. The two input paths share an internal optical mode, the total photon number is supplied, and the relative phase reference is calibrated. Across-copy classical adaptation is allowed.
 
+The sister project [Photonic Cycle Phase Cost](https://github.com/GoGoKo699/Photonic-Cycle-Phase-Cost) establishes the corresponding Fisher-information limit for a signed overlap cycle. The [cycle comparison](science/cycle-comparison.md) explains how the collision argument extends and why the two receiver designs differ.
+
 ## Read and reproduce
 
 Start with the [scientific overview](science/README.md), or use the [learning route](learning/README.md) to work from detector statistics to the sharp bound. The [related-work comparison](references/RELATED_WORK.md) identifies the established occupancy formulas and the extra step needed to bound phase readout.

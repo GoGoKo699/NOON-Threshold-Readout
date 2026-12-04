@@ -10,6 +10,7 @@ A NOON state encodes a relative phase between two ways of placing all N photons 
 | [Sharp quadratic window](critical-window.md) | Collision approximation and optimal one-shot limit at a fixed ratio of modes to squared photon number |
 | [Structure of optimal receivers](stability.md) | Necessary optical overlap and phase arrangement at equality |
 | [Detector loss and dark counts](detector-noise.md) | Exact loss factor and a dark-count law for the one-arm architecture |
+| [Photonic-cycle comparison](cycle-comparison.md) | A related threshold limit for cycle-coefficient Fisher information at a quadratic detector budget |
 
 Two parts of the converse matter physically. The outputs associated with the two input arms must be orthogonal, so their optical overlaps have phases whose weighted mean is zero. Threshold detection adds together number records that share the same support. An extra photon in a clicked port is therefore an unobserved phase, and those phases can cancel. The sharp proof quantifies this cancellation even for receivers with highly unequal port weights.
 

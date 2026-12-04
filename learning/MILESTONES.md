@@ -1,6 +1,6 @@
 # Project understanding map
 
-The 30 milestones give a route from two-path interference to the optimal detector scaling. The first 12 connect optical amplitudes, detector records, and binary decision theory. The remaining 18 build the protocol and its converse, then use their matching constant to describe the architecture and the scope of the result. Use the [source bridge](MIATTO_SAFARI_BOYD_BRIDGE.md) for the educational reading and the three-photon calculation.
+The 30 milestones give a route from two-path interference to the optimal detector scaling. The first 12 connect optical amplitudes, detector records, and binary decision theory. The remaining 18 build the protocol and its converse, then use their matching constant to describe the architecture and the scope of the result. Use the [multiplexing bridge](MIATTO_SAFARI_BOYD_BRIDGE.md) for the three-photon calculation and the [shared Fourier reading](KOTOWSKI_BRIDGE.md) for the connection to photonic cycles.
 
 ## Phase I · Background and preliminaries
 
@@ -37,7 +37,7 @@ The 30 milestones give a route from two-path interference to the optimal detecto
 - **Question** — Which information in the full occupation vector determines the sign after the balanced mixer?
 - **Target** — Relate each output occupation to the parity of the photon count in the negative-phase arm.
 - **Dependencies and connection** — M01–M03. The ideal number-resolving benchmark gives a concrete bit that threshold detection must approximate.
-- **Read** — [Construction](../science/construction.md) and [worked example](MIATTO_SAFARI_BOYD_BRIDGE.md#worked-example-with-three-photons-and-a-two-bin-fanout).
+- **Read** — [Construction](../science/construction.md), [worked example](MIATTO_SAFARI_BOYD_BRIDGE.md#worked-example-with-three-photons-and-a-two-bin-fanout), and [two-output Fourier exercise](KOTOWSKI_BRIDGE.md#an-exercise-with-two-output-modes).
 
 ### M06 Threshold clicks reveal a support
 
@@ -212,6 +212,6 @@ The 30 milestones give a route from two-path interference to the optimal detecto
 ### M30 The complete readout tradeoff
 
 - **Question** — What can one conclude about implementing a parity readout with threshold detectors?
-- **Target** — Relate the optical mechanism, the uniform detector and shot law, the sharp constant, the asymmetry of the attaining design, and the receiver restrictions that make the conclusion valid.
+- **Target** — Relate the optical mechanism, the uniform detector and shot law, the sharp constant, and the asymmetry of the attaining design. Explain why the related photonic-cycle theorem tracks Fisher information and fans out every Fourier output.
 - **Dependencies and connection** — M12–M29. Compare the number-resolving benchmark, the actual threshold decoder, and the arbitrary-receiver converse within one resource account.
-- **Read** — [Model](../science/model.md), [construction](../science/construction.md), [critical window](../science/critical-window.md), [stability](../science/stability.md), and [detector noise](../science/detector-noise.md).
+- **Read** — [Model](../science/model.md), [construction](../science/construction.md), [critical window](../science/critical-window.md), [stability](../science/stability.md), [detector noise](../science/detector-noise.md), and [cycle comparison](../science/cycle-comparison.md).

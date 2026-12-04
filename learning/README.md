@@ -2,7 +2,7 @@
 
 A source supplies one of two optical states with the same known photon number. The lab can mix the paths and register which output modes clicked. The learning route explains how those clicks reveal the relative sign and why the number of available detector modes sets the shot cost.
 
-Start with the [source bridge and three-photon example](MIATTO_SAFARI_BOYD_BRIDGE.md). It connects the balanced multiplexing calculation of Filippo M. Miatto, Akbar Safari, and Robert W. Boyd to a receiver that spreads just one output arm. Then use the [30-milestone map](MILESTONES.md) to follow the construction, the general bounds, and the sharp result.
+Start with the [source bridge and three-photon example](MIATTO_SAFARI_BOYD_BRIDGE.md). It connects the balanced multiplexing calculation of Filippo M. Miatto, Akbar Safari, and Robert W. Boyd to a receiver that spreads just one output arm. The [shared Fourier reading](KOTOWSKI_BRIDGE.md) links the NOON parity benchmark to the occupation score of a photonic cycle. Then use the [30-milestone map](MILESTONES.md) to follow the construction, the general bounds, and the sharp result.
 
 | To understand | Read |
 |---|---|
@@ -11,4 +11,5 @@ Start with the [source bridge and three-photon example](MIATTO_SAFARI_BOYD_BRIDG
 | Why other static passive receivers face the same detector scaling | [Uniform bounds](../science/uniform-bounds.md) |
 | How the constant and the optimal architecture emerge | [Critical window](../science/critical-window.md) and [stability](../science/stability.md) |
 | How detector imperfections change the claim | [Detector noise](../science/detector-noise.md) |
+| How threshold collision bounds extend to photonic cycles | [Shared Fourier reading](KOTOWSKI_BRIDGE.md) and [cycle comparison](../science/cycle-comparison.md) |
 | How to check the finite calculations | [Verification](../verification/README.md) |

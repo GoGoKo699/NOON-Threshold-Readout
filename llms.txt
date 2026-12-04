@@ -15,7 +15,8 @@
 
 ## Study, attribution, and verification
 
-- [Learning route](learning/README.md): Miatto, Safari, and Boyd, published article and bridge.
+- [Learning route](learning/README.md): optical multiplexing from Miatto, Safari, and Boyd, and Fourier occupation readout from Kotowski and coauthors.
+- [Photonic-cycle comparison](science/cycle-comparison.md): common collision mechanisms and the distinct sharp results for NOON total variation and cycle Fisher information.
 - [Thirty project milestones](learning/MILESTONES.md): detector basics, optical interference, construction, converse, and imperfect readout.
 - [Related work](references/RELATED_WORK.md): inherited detector and Poisson laws, phase-estimation comparisons, and novelty scope.
 - [Structured sources](references/SOURCES.json): persistent identifiers and reading scopes.
