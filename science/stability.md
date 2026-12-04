@@ -21,7 +21,7 @@ Use the vacuum fanout from the [converse](critical-window.md#refine-the-support-
 
 $$
 W^N\left(
-\exp\!\left[-\binom N2\sum_jp_j^2\delta_j\right]
+\exp\left[-\binom N2\sum_jp_j^2\delta_j\right]
 +o(1)
 \right)
 $$

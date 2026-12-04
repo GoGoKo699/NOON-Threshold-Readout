@@ -31,7 +31,7 @@ $$
 with the weight set to zero on paths that reach $`D_k=m`$ before the product ends. For $`m\ge 2N`$, the logarithm of the product is $`-\sum_kD_k/m+O(N^3/m^2)`$ uniformly over paths. Write $`\sum_kD_k=\sum_{i=1}^{N-1}(N-i)B_i`$ with independent fair bits $`B_i`$. Their generating function gives
 
 $$
-\log\mathbb E\exp\!\left(-\frac{1}{m}\sum_kD_k\right)
+\log\mathbb E\exp\left(-\frac{1}{m}\sum_kD_k\right)
 =\sum_{i=1}^{N-1}\log\frac{1+e^{-(N-i)/m}}{2}
 =-\frac{N(N-1)}{4m}+O(N^3/m^2).
 $$
@@ -50,7 +50,7 @@ $$
 
 Set $`h=N^{-7/4}`$. Split port $`j`$ into $`\max\{1,\lceil p_j/h\rceil\}`$ equal vacuum fanout ports, so each child inherits the parent’s phase and carries an equal share of its weight. This transforms the columns by a passive isometry and preserves $`W`$ and $`\sum p_j\xi_j`$. The refined count $`M^\prime`$ satisfies $`M\le M^\prime\le M+1/h`$, and every refined $`p_j\le h`$. The coarse click pattern is a deterministic function of the refined one, so the refined distance bounds $`V(U)`$ from above. All quantities below use the refined weights and phases.
 
-Put $`Q=\sum_jp_j^2`$, $`Q_\xi=\sum_jp_j^2\xi_j`$ and $`R=\sum_jp_j^3`$. Then $`1/M^\prime\le Q\le h`$ and $`R\le h^2`$. Let $`L=\sum_{i<j}\mathbf 1_{J_i=J_j}`$ count colliding pairs and $`r=N-|C|`$. The probability of any triple is at most $`\binom N3R`$, and $`r=L`$ when there are no triples. The pair indicators have mean $`Q`$. Each indicator is independent of the collection on draw pairs disjoint from its own pair. A pair of distinct indicators sharing one draw index has joint mean $`R`$. The following bound is due to Arratia, Goldstein and Gordon. [Poisson approximation theorem](https://doi.org/10.1214/aop/1176991491)
+Put $`Q=\sum_jp_j^2`$, $`Q_\xi=\sum_jp_j^2\xi_j`$ and $`R=\sum_jp_j^3`$. Then $`1/M^\prime\le Q\le h`$ and $`R\le h^2`$. Let $`L=\sum_{i\lt j}\mathbf 1_{J_i=J_j}`$ count colliding pairs and $`r=N-|C|`$. The probability of any triple is at most $`\binom N3R`$, and $`r=L`$ when there are no triples. The pair indicators have mean $`Q`$. Each indicator is independent of the collection on draw pairs disjoint from its own pair. A pair of distinct indicators sharing one draw index has joint mean $`R`$. The following bound is due to Arratia, Goldstein and Gordon. [Poisson approximation theorem](https://doi.org/10.1214/aop/1176991491)
 
 $$
 d_{\mathrm{TV}}\bigl(\mathcal L(L),\mathrm{Pois}(\mu)\bigr)
@@ -68,13 +68,13 @@ Write $`s_C=\sum_{j\in C}p_j`$ and $`t_C=\sum_{j\in C}p_j\xi_j`$. The phase of o
 To make this estimate uniform, let $`s=\sum_{i=1}^N p_{J_i}`$ and $`t=\sum_{i=1}^N p_{J_i}\xi_{J_i}`$. Their means are $`NQ`$ and $`NQ_\xi`$, and their centered second moments are each at most $`NR`$. Removing repeat terms gives $`|s-s_C|,|t-t_C|\le rh`$. Chebyshev’s and Markov’s inequalities yield
 
 $$
-\mathbb P(s_C<NQ/2)=O\bigl(R/(NQ^2)+Nh\bigr)=O(Nh).
+\mathbb P(s_C\lt NQ/2)=O\bigl(R/(NQ^2)+Nh\bigr)=O(Nh).
 $$
 
 On $`s_C\ge NQ/2`$, the expected repeat-conditioning error is $`O(\mathbb E[r^2]h/(NQ))=O(N^3h^2)`$. To replace $`|t_C/s_C|^r`$ by $`(|Q_\xi|/Q)^r`$, use the $`r`$-Lipschitz property of $`x\mapsto x^r`$ on $`[0,1]`$, with the power taken as one when $`r=0`$. Its error on that event is bounded in mean by
 
 $$
-O\!\left(\frac{\mathbb E[r(|s-NQ|+|t-NQ_\xi|)]+h\mathbb E[r^2]}{NQ}\right)
+O\left(\frac{\mathbb E[r(|s-NQ|+|t-NQ_\xi|)]+h\mathbb E[r^2]}{NQ}\right)
 =O(N^{3/2}h+N^3h^2).
 $$
 
