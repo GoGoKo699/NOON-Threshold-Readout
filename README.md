@@ -12,7 +12,7 @@ A balanced beam splitter followed by uniform fanout on **one** output arm attain
 
 | Question | Result |
 | --- | --- |
-| How does a subquadratic detector budget affect copies? | The logarithm of the minimum fixed-confidence shot count scales as $1+\min\{N,N^2/M\}$. [Uniform bounds](science/uniform-bounds.md) |
+| How does a subquadratic detector budget affect copies? | The logarithm of the minimum fixed-confidence shot count scales as $`1+\min\{N,N^2/M\}`$. [Uniform bounds](science/uniform-bounds.md) |
 | How do I build and use the receiver? | Use one balanced mixer, a passive splitter tree, and a parity rule. [Construction](science/construction.md) |
 | Can another optical network beat this limit? | The critical converse covers arbitrary column amplitudes, phases, and nonuniform fanout. [Sharp limit](science/critical-window.md) |
 | What do nearly optimal receivers look like? | Almost all ports carry near-uniform weight of one phase. Half the optical overlap weight belongs to the opposite phase and concentrates on a vanishing fraction of ports. [Structure](science/stability.md) |

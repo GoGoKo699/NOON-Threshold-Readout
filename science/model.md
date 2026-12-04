@@ -24,20 +24,20 @@ For a full number record with occupancies summing to N, its off-diagonal number-
 
 ```math
 A(C)=
-\sum_{\operatorname{supp}(n)=C}\frac{N!}{\prod_j n_j!}\prod_j z_j^{n_j}
+\sum_{\mathrm{supp}(n)=C}\frac{N!}{\prod_j n_j!}\prod_j z_j^{n_j}
 =\sum_{T\subseteq C}(-1)^{|C|-|T|}\left(\sum_{j\in T}z_j\right)^N .
 ```
 
 The diagonal term a(C) is the average click law of the two definite-arm Fock states. If the relative phase between the two amplitudes is φ, the click probability is a(C) plus the real part of the corresponding phase-twisted coefficient. The Cauchy–Schwarz inequality applied to the two projected optical states gives the positivity bound.
 
 ```math
-P_\phi(C)=a(C)+\operatorname{Re}\!\left(e^{i\phi} A(C)\right),\qquad |A(C)|\le a(C).
+P_\phi(C)=a(C)+\mathrm{Re}\!\left(e^{i\phi} A(C)\right),\qquad |A(C)|\le a(C).
 ```
 
 For the sign pair at φ equal to zero and π, the two click laws have total variation distance V for this interferometer. Let V_N(M) denote its supremum over the allowed interferometers.
 
 ```math
-V=\frac12\sum_C |P_+(C)-P_-(C)|=\sum_C\left|\operatorname{Re} A(C)\right|.
+V=\frac12\sum_C |P_+(C)-P_-(C)|=\sum_C\left|\mathrm{Re} A(C)\right|.
 ```
 
 The success probability with equal priors is (1+V)/2, using the more likely sign for the observed pattern.
@@ -56,8 +56,8 @@ This is a signed-amplitude identity. The law p need not equal the physical click
 
 | Quantity | Interpretation |
 | --- | --- |
-| $W^N$ | Initial cross-weight of the two columns in the number record |
-| $\mathbb E_p[Y\mid S]$ | Interference remaining after number records with the same clicks are combined |
-| $V_N(M)$ | Highest single-shot total variation over receivers with at most M ports |
+| $`W^N`$ | Initial cross-weight of the two columns in the number record |
+| $`\mathbb E_p[Y\mid S]`$ | Interference remaining after number records with the same clicks are combined |
+| $`V_N(M)`$ | Highest single-shot total variation over receivers with at most M ports |
 
 See [uniform bounds](uniform-bounds.md) for the detector and copy tradeoff and [critical-window proof](critical-window.md) for the sharp limit.
