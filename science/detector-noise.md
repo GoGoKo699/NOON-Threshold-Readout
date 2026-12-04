@@ -23,7 +23,7 @@ in a fixed interferometer. For the observed support $`D`$, the dark-click
 channel has transition probabilities
 
 $$
-Q_d(D\mid C)=\mathbf 1_{\{C\subseteq D\}}\,
+Q_d(D\mid C)=\mathbf 1_{C\subseteq D}
  d^{|D\setminus C|}(1-d)^{M-|D|}.
 $$
 
@@ -57,7 +57,7 @@ uniformly in the $`L`$ bins. For $`r\in\{0,\ldots,L\}`$, use the
 recurrence
 
 $$
-p_0(r)=\mathbf 1_{\{r=0\}},\qquad
+p_0(r)=\mathbf 1_{r=0},\qquad
 p_{k+1}(r)=\frac rL p_k(r)+\frac{L-r+1}{L}p_k(r-1),
 $$
 
@@ -123,7 +123,7 @@ photon in an empty bin increases the count and leaves the sign
 unchanged. Thus
 
 $$
-a_0(r)=\mathbf 1_{\{r=0\}},\qquad
+a_0(r)=\mathbf 1_{r=0},\qquad
 a_{n+1}(r)=\frac{1-r/L}{2}a_n(r)+
             \frac{1-(r-1)/L}{2}a_n(r-1).
 $$
