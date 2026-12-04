@@ -1,0 +1,22 @@
+# NOON Threshold Readout
+
+> A sharp detector-mode and copy tradeoff for sign discrimination of known-N optical NOON states with passive optics, vacuum inputs, and terminal threshold detection.
+
+## Scientific results
+
+- [Repository overview](README.md): headline result, experiment, and reproduction.
+- [Scientific reading map](science/README.md): motivation and proof dependencies.
+- [Optical model](science/model.md): orthogonal optical columns, coherent number amplitudes, click aggregation, and total variation.
+- [Sharp quadratic window](science/critical-window.md): optimal total variation approaches exp(-1/(4 alpha)) when M/N^2 approaches alpha > 0. Equal-prior success is (1+TV)/2.
+- [Uniform detector and copy law](science/uniform-bounds.md): the optimum scales as -log TV = Theta(min(N,N^2/M)); the copy law includes across-shot classical feedback.
+- [One-arm receiver](science/construction.md): balanced splitter, one-arm fanout, exact signed-occupancy recurrence, and an all-shot parity decoder.
+- [Optimality structure](science/stability.md): near-equality geometry for the complex optical overlaps.
+- [Detector noise](science/detector-noise.md): uniform transmission scales the complete sign difference by eta^N; the false-click formula and associated design optimization apply to the one-arm receiver.
+
+## Study, attribution, and verification
+
+- [Learning route](learning/README.md): Miatto, Safari, and Boyd, published article and bridge.
+- [Thirty project milestones](learning/MILESTONES.md): detector basics, optical interference, construction, converse, and imperfect readout.
+- [Related work](references/RELATED_WORK.md): inherited detector and Poisson laws, phase-estimation comparisons, and novelty scope.
+- [Structured sources](references/SOURCES.json): persistent identifiers and reading scopes.
+- [Verifier guide](verification/README.md): runnable microscopic and asymptotic checks; mathematical proofs determine the universal claims.

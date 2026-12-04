@@ -1,0 +1,85 @@
+{
+  "complex_networks": {
+    "cases": 60,
+    "photon_range": [
+      2,
+      5
+    ],
+    "port_range": [
+      2,
+      6
+    ],
+    "max_support_error": "1.41e-16",
+    "max_phase_probability_error": "3.33e-16"
+  },
+  "exact_receivers": {
+    "one_arm_exact_rational_cases": 50,
+    "two_port_exact_rational_cases": 24,
+    "loss_and_independent_dark_count_cases": 24
+  },
+  "critical_window": [
+    {
+      "alpha": 0.25,
+      "photons": 40,
+      "threshold_modes": 400,
+      "one_arm_contrast": 0.37625875,
+      "critical_limit": 0.36787944
+    },
+    {
+      "alpha": 0.25,
+      "photons": 160,
+      "threshold_modes": 6400,
+      "one_arm_contrast": 0.3701282,
+      "critical_limit": 0.36787944
+    },
+    {
+      "alpha": 0.25,
+      "photons": 640,
+      "threshold_modes": 102400,
+      "one_arm_contrast": 0.36845111,
+      "critical_limit": 0.36787944
+    },
+    {
+      "alpha": 1.0,
+      "photons": 40,
+      "threshold_modes": 1600,
+      "one_arm_contrast": 0.78354105,
+      "critical_limit": 0.77880078
+    },
+    {
+      "alpha": 1.0,
+      "photons": 160,
+      "threshold_modes": 25600,
+      "one_arm_contrast": 0.78000961,
+      "critical_limit": 0.77880078
+    },
+    {
+      "alpha": 1.0,
+      "photons": 640,
+      "threshold_modes": 409600,
+      "one_arm_contrast": 0.7791045,
+      "critical_limit": 0.77880078
+    },
+    {
+      "alpha": 2.0,
+      "photons": 40,
+      "threshold_modes": 3200,
+      "one_arm_contrast": 0.88521782,
+      "critical_limit": 0.8824969
+    },
+    {
+      "alpha": 2.0,
+      "photons": 160,
+      "threshold_modes": 51200,
+      "one_arm_contrast": 0.88318401,
+      "critical_limit": 0.8824969
+    },
+    {
+      "alpha": 2.0,
+      "photons": 640,
+      "threshold_modes": 819200,
+      "one_arm_contrast": 0.88266912,
+      "critical_limit": 0.8824969
+    }
+  ]
+}

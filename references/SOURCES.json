@@ -1,0 +1,71 @@
+[
+  {
+    "authors": [
+      "Filippo M. Miatto",
+      "Akbar Safari",
+      "Robert W. Boyd"
+    ],
+    "title": "Explicit formulas for photon number discrimination with on/off detectors",
+    "year": 2018,
+    "identifier": "10.1364/AO.57.006750",
+    "url": "https://doi.org/10.1364/AO.57.006750",
+    "role": "Educational anchor. Published sections 2, 2A, 2B and 4A cover the model, occupancy, noise and NOON heralding."
+  },
+  {
+    "authors": [
+      "Jan Sperling",
+      "Werner Vogel",
+      "Girish S. Agarwal"
+    ],
+    "title": "True photocounting statistics of multiple on-off detectors",
+    "year": 2012,
+    "identifier": "10.1103/PhysRevA.85.023820",
+    "url": "https://doi.org/10.1103/PhysRevA.85.023820",
+    "role": "Threshold detector measurement foundations."
+  },
+  {
+    "authors": [
+      "Jaromír Fiurášek"
+    ],
+    "title": "Fundamental limits on determination of photon number statistics from measurements with multiplexed on/off detectors",
+    "year": 2025,
+    "identifier": "10.1103/49wr-wgf7",
+    "url": "https://doi.org/10.1103/49wr-wgf7",
+    "role": "Closest finite-channel inverse problem for unknown number statistics and parity."
+  },
+  {
+    "title": "Double-port measurements for robust quantum optical metrology",
+    "year": 2021,
+    "identifier": "10.1103/PhysRevA.103.042611",
+    "url": "https://doi.org/10.1103/PhysRevA.103.042611",
+    "role": "Phase estimation with two-port number and parity measurements under loss.",
+    "authors": [
+      "Wei Zhong",
+      "Lan Zhou",
+      "Yu-Bo Sheng"
+    ]
+  },
+  {
+    "authors": [
+      "S. Eshete",
+      "T. Meier",
+      "P. Sharapova",
+      "J. Sperling"
+    ],
+    "title": "Quantum metrology with click-counting measurements",
+    "url": "https://www.cewqo29.ff.vu.lt/wp-content/uploads/2025/06/19-Sitotaw-Gebremeskel.pdf",
+    "role": "Conference abstract on click-based counterparts of NOON states."
+  },
+  {
+    "authors": [
+      "Richard Arratia",
+      "Larry Goldstein",
+      "Louis Gordon"
+    ],
+    "title": "Two Moments Suffice for Poisson Approximations: The Chen-Stein Method",
+    "year": 1989,
+    "identifier": "10.1214/aop/1176991491",
+    "url": "https://doi.org/10.1214/aop/1176991491",
+    "role": "Theorem 1, dependency-neighborhood Poisson approximation."
+  }
+]
