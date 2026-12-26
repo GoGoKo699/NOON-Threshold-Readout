@@ -10,6 +10,6 @@ Start with the [source bridge and three-photon example](MIATTO_SAFARI_BOYD_BRIDG
 | How to build the receiver and decide the sign | [Construction](../science/construction.md) |
 | Why other static passive receivers face the same detector scaling | [Uniform bounds](../science/uniform-bounds.md) |
 | How the constant and the optimal architecture emerge | [Critical window](../science/critical-window.md) and [stability](../science/stability.md) |
-| How detector imperfections change the claim | [Detector noise](../science/detector-noise.md) |
+| How dark clicks change the useful splitter width | [Worked example](MIATTO_SAFARI_BOYD_BRIDGE.md#when-a-dark-click-changes-the-decision), [detector noise](../science/detector-noise.md) and [optimal noisy readout](../science/noisy-converse.md) |
 | How threshold collision bounds extend to photonic cycles | [Shared Fourier reading](KOTOWSKI_BRIDGE.md) and [cycle comparison](../science/cycle-comparison.md) |
 | How to check the finite calculations | [Verification](../verification/README.md) |

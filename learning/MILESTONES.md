@@ -1,6 +1,6 @@
 # Project understanding map
 
-The 30 milestones give a route from two-path interference to the optimal detector scaling. The first 12 connect optical amplitudes, detector records, and binary decision theory. The remaining 18 build the protocol and its converse, then use their matching constant to describe the architecture and the scope of the result. Use the [multiplexing bridge](MIATTO_SAFARI_BOYD_BRIDGE.md) for the three-photon calculation and the [shared Fourier reading](KOTOWSKI_BRIDGE.md) for the connection to photonic cycles.
+The 30 milestones give a route from two-path interference to the optimal detector scaling. The first 12 connect optical amplitudes, detector records, and binary decision theory. The remaining 18 build the protocol and its converse, infer the architecture from the sharp ideal limit, and explain how detector noise changes the useful splitter width. Use the [multiplexing bridge](MIATTO_SAFARI_BOYD_BRIDGE.md) for the three-photon calculation and the [shared Fourier reading](KOTOWSKI_BRIDGE.md) for the connection to photonic cycles.
 
 ## Phase I · Background and preliminaries
 
@@ -202,16 +202,16 @@ The 30 milestones give a route from two-path interference to the optimal detecto
 - **Dependencies and connection** — M20, M23 and M26–M27. The receiver geometry becomes a consequence of the converse.
 - **Read** — [Stability](../science/stability.md).
 
-### M29 Imperfect detectors
+### M29 A clicked port can be empty
 
-- **Question** — Which parts of the ideal argument survive inefficient detection or spurious clicks?
-- **Target** — Track the interference term under the stated loss model and distinguish a statement about the parity receiver under dark counts from a claim about optimal readout.
-- **Dependencies and connection** — M06, M09 and M20–M27. Imperfections introduce mechanisms beyond collisions of detected photons.
-- **Read** — [Detector noise](../science/detector-noise.md) and [source bridge](MIATTO_SAFARI_BOYD_BRIDGE.md#targeted-reading).
+- **Question** — How can a bound on dark clicks apply to a receiver that uses the entire click pattern?
+- **Target** — Derive the survival factor and the one-arm parity penalty. Write the clicked-port series, explain how splitting bright ports and reducing spurious clicks can only help, and use the known photon number to identify the relevant coefficient.
+- **Dependencies and connection** — M06, M09, M11, M13 and M20–M28. Column orthogonality controls the combined penalty from missed and extra counts. Restricting the total click count keeps the bound sharp even for slowly diverging exponents.
+- **Read** — [Dark-click example](MIATTO_SAFARI_BOYD_BRIDGE.md#when-a-dark-click-changes-the-decision), [detector noise](../science/detector-noise.md) and [general converse](../science/noisy-converse.md).
 
 ### M30 The complete readout tradeoff
 
 - **Question** — What can one conclude about implementing a parity readout with threshold detectors?
-- **Target** — Relate the optical mechanism, the uniform detector and shot law, the sharp constant, and the asymmetry of the attaining design. Explain why the related photonic-cycle theorem tracks Fisher information and fans out every Fourier output.
+- **Target** — State the joint budget, efficiency and dark-probability conditions for bounded repetitions. Explain the optimal fanout width, the ideal critical constant and the unresolved noisy critical constant. Describe why the related photonic-cycle theorem tracks Fisher information and fans out every Fourier output.
 - **Dependencies and connection** — M12–M29. Compare the number-resolving benchmark, the actual threshold decoder, and the arbitrary-receiver converse within one resource account.
-- **Read** — [Model](../science/model.md), [construction](../science/construction.md), [critical window](../science/critical-window.md), [stability](../science/stability.md), [detector noise](../science/detector-noise.md), and [cycle comparison](../science/cycle-comparison.md).
+- **Read** — [Model](../science/model.md), [construction](../science/construction.md), [critical window](../science/critical-window.md), [stability](../science/stability.md), [noisy tradeoff](../science/noisy-converse.md), and [cycle comparison](../science/cycle-comparison.md).

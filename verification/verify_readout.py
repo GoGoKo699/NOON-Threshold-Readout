@@ -4,7 +4,7 @@ import argparse
 from fractions import Fraction
 from itertools import combinations
 import json
-from math import cos, exp, factorial, pi, prod, sin, sqrt
+from math import cos, exp, factorial, log, pi, prod, sin, sqrt
 from pathlib import Path
 import random
 
@@ -281,6 +281,121 @@ def critical_window_checks():
     return records
 
 
+def add_dark_bits(records, probabilities):
+    """Apply the independent OR channel directly to a distribution of masks."""
+    result = list(records)
+    for j, b in enumerate(probabilities):
+        bit = 1 << j
+        for mask in range(len(records)):
+            if not mask & bit:
+                result[mask | bit] += b * result[mask]
+                result[mask] *= 1 - b
+    return result
+
+
+def click_coefficients(weights, photons, dark):
+    """Extract each degree-N coefficient, with complex overlap weights."""
+    W = sum(map(abs, weights))
+    if W == 0:
+        return [0] * (1 << len(weights))
+    factors = []
+    for overlap, b in zip(weights, dark):
+        w = photons * overlap / W
+        click = [b] + [w**k / factorial(k) for k in range(1, photons + 1)]
+        factors.append((1 - b, click))
+    for_mask = []
+    for mask in range(1 << len(weights)):
+        poly = [1] + [0] * photons
+        for j, (silent, click) in enumerate(factors):
+            if mask & (1 << j):
+                poly = [sum(poly[i] * click[k - i] for i in range(k + 1))
+                        for k in range(photons + 1)]
+            else:
+                poly = [silent * term for term in poly]
+        for_mask.append(poly[-1] * W**photons * factorial(photons) / photons**photons)
+    return for_mask
+
+
+def check_noisy_patterns():
+    """Compare the signed series to optical amplitudes and test the refinement."""
+    rng = random.Random(1701)
+    worst = 0.0
+    cases = 0
+    for ports in range(2, 6):
+        for photons in range(1, 6):
+            u, v = complex_columns(ports, rng)
+            weights = [a.conjugate() * b for a, b in zip(u, v)]
+            dark = [rng.uniform(0.01, 0.4) for _ in u]
+            # Split the first mode into two dark-free children. Halve the
+            # remaining dark probabilities and restore them by postprocessing.
+            children = [weights[0] / 2] * 2 + weights[1:]
+            reduced = [0, 0] + [b / 2 for b in dark[1:]]
+            add_back = [dark[0]] + [b / (2 - b) for b in dark[1:]]
+            richer = click_coefficients(children, photons, reduced)
+            merged = [0j] * (1 << ports)
+            for mask, amplitude in enumerate(richer):
+                parent = (mask >> 2 << 1) | int(bool(mask & 3))
+                merged[parent] += amplitude
+            simulated = add_dark_bits(merged, add_back)
+            signed = click_coefficients(weights, photons, dark)
+            assert max(abs(z - w) for z, w in zip(signed, simulated)) < TOLERANCE
+            assert sum(map(abs, signed)) <= sum(map(abs, richer)) + TOLERANCE
+            # Two probe phases test the real and imaginary parts separately.
+            for phase, unit in ((0, 1), (pi / 2, 1j)):
+                plus = add_dark_bits(fock_records(u, v, photons, phase)[2], dark)
+                minus = add_dark_bits(fock_records(u, v, photons, phase + pi)[2], dark)
+                assert abs(sum(plus) - 1) < TOLERANCE
+                assert abs(sum(minus) - 1) < TOLERANCE
+                error = max(abs((p - q) / 2 - (unit * a).real)
+                            for p, q, a in zip(plus, minus, signed))
+                assert error < TOLERANCE
+                worst = max(worst, error)
+                cases += 1
+
+    # A spectator's independent clicks cannot decrease full-record TV.
+    d = Fraction(1, 8)
+    for ports in (2, 3):
+        weights = [Fraction(1, 2), Fraction(-1, 2)] + [Fraction(0)] * (ports - 2)
+        signed = click_coefficients(weights, 2, [d] * ports)
+        direct = add_dark_bits(occupancy_transform(weights, 2), [d] * ports)
+        assert signed == direct
+        assert sum(map(abs, signed)) == Fraction(7, 8)
+    return {
+        "phase_and_network_cases": cases,
+        "refinement_cases": cases // 2,
+        "max_signed_error": f"{worst:.2e}",
+        "two_photon_tv_with_or_without_idle_port": "7/8",
+    }
+
+
+def check_noisy_rates():
+    """Evaluate finite contrasts on both sides of the width crossover."""
+    rows = []
+    for ratio in (0.25, 1.0):
+        previous = float("inf")
+        for n in (100, 400, 1600):
+            d = 1 / (2 * n)
+            modes = round(ratio * n**1.5)
+            bins = min(modes - 1, int(n / sqrt(8 * d)))
+            masses = signed_click_counts(n, bins)
+            contrast = sum(v * (1 - 2 * d)**(bins - k) for k, v in enumerate(masses))
+            assert 0 < contrast < 1
+            t = max(n / (2 * modes), sqrt(2 * d))
+            target = n * t - 2 * modes * (t * t / 2 - d)
+            assert abs(target - (n * n / (4 * bins) + 2 * bins * d)) <= t * t
+            relative = -log(contrast) / target
+            assert abs(relative - 1) < previous
+            previous = abs(relative - 1)
+            rows.append({
+                "photons": n,
+                "mode_budget": modes,
+                "fanout_bins": bins,
+                "negative_log_contrast_over_F": round(relative, 6),
+            })
+        assert previous < 0.015
+    return rows
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--write-results", action="store_true", help="refresh the saved JSON results")
@@ -289,6 +404,8 @@ def main():
         "complex_networks": varied_network_checks(),
         "exact_receivers": exact_receiver_checks(),
         "critical_window": critical_window_checks(),
+        "noisy_patterns": check_noisy_patterns(),
+        "noisy_decay": check_noisy_rates(),
     }
     output = json.dumps(results, indent=2) + "\n"
     if args.write_results:
