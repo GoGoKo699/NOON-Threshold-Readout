@@ -9,8 +9,10 @@ c\min\{N,N^2/M\}\le -\log V_N(M)\le C\min\{N,N^2/M\}.
 For any fixed error target strictly between zero and one half, let R_N(M) be the minimum number of copies. Classical feedback across shots is allowed. Then
 
 ```math
-\log R_N(M)=\Theta\!\left(1+\min\{N,N^2/M\}\right).
+\log(1+R_N(M))=\Theta\!\left(1+\min\{N,N^2/M\}\right).
 ```
+
+The added one inside the logarithm matters when a single shot suffices. For instance, if M/N² tends to infinity, the collision-free probability in the construction below tends to one and the error tends to zero in one shot. For subquadratic budgets the copy count diverges and the added one can be dropped.
 
 Thus a proportional detector budget M of order N costs exponentially many copies. A quadratic budget is necessary and sufficient for fixed-confidence readout with a bounded number of copies. The [critical-window result](critical-window.md) gives the exact one-copy success for any fixed positive ratio M/N².
 
