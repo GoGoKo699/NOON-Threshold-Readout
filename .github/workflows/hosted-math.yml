@@ -28,7 +28,7 @@ jobs:
     timeout-minutes: 45
     env:
       CAPTURE_REVISION: 'bcbde696f5d320a7625c2dc7ffe69607c2e0ffa4'
-      PROOF_PAGE: 'science/noisy-converse.md'
+      PROOF_PAGE: 'science/detector-noise.md'
     steps:
       - name: Check out validation helper source
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
