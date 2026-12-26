@@ -1,6 +1,16 @@
 # NOON Threshold Readout
 
-How many on/off detectors are needed to read the relative sign of an N-photon NOON state?
+How many on/off detectors are needed to read the relative sign of an N-photon NOON state? When do extra detectors stop helping?
+
+With static passive optics, vacuum auxiliary inputs and independent detector noise, **a bounded number of shots suffices** at any fixed error target strictly between zero and one half exactly when three conditions hold together.
+
+- The budget $`M`$ supplies at least a constant times $`N^2`$ detector modes.
+- Each detector's dark probability $`d`$ is $`O(N^{-2})`$ per shot.
+- The uniform loss probability $`1-\eta`$ per photon is $`O(N^{-1})`$.
+
+A collision hides a photon. A dark click adds a spurious count. Finer splitting trades one error for the other. Even with unlimited detector modes, as $`d\to0`$ with $`N^2d\to\infty`$, the best single-shot total variation falls to $`\eta^N\exp[-(1+o(1))N\sqrt{2d}]`$. Fanout into about $`N/\sqrt{8d}`$ bins on one arm attains this rate. The [noisy readout theorem](science/noisy-converse.md) gives both sides of the budget crossover for arbitrary static passive optics and full click records.
+
+## Ideal detectors
 
 With a static passive interferometer, vacuum inputs, and ideal threshold detectors, a fixed number of shots requires a quadratic number of detector modes. When the number M of detector modes grows as αN², the optimal single-shot success probability for equal priors converges to
 
@@ -10,13 +20,15 @@ With a static passive interferometer, vacuum inputs, and ideal threshold detecto
 
 A balanced beam splitter followed by uniform fanout on **one** output arm attains the limit. Count clicks in that arm and use their parity, together with the known parity of N, to report a sign on every shot. The upper bound allows arbitrary static optical mixing and the full click pattern. An ideal number-resolving detector can read the parity directly after the two-port mixer.
 
+## Reading guide
+
 | Question | Result |
 | --- | --- |
-| How does a subquadratic detector budget affect copies? | The logarithm of the minimum fixed-confidence shot count scales as $`1+\min\{N,N^2/M\}`$. [Uniform bounds](science/uniform-bounds.md) |
+| How does a subquadratic budget of ideal detectors affect copies? | The logarithm of the minimum fixed-confidence shot count scales as $`1+\min\{N,N^2/M\}`$. [Uniform bounds](science/uniform-bounds.md) |
 | How do I build and use the receiver? | Use one balanced mixer, a passive splitter tree, and a parity rule. [Construction](science/construction.md) |
 | Can another optical network beat this limit? | The critical converse covers arbitrary column amplitudes, phases, and nonuniform fanout. [Sharp limit](science/critical-window.md) |
 | What do nearly optimal receivers look like? | Almost all ports carry near-uniform weight of one phase. Half the optical overlap weight belongs to the opposite phase and concentrates on a vanishing fraction of ports. [Structure](science/stability.md) |
-| What changes with detector imperfections? | Uniform pure loss multiplies sign contrast by the probability that all photons survive. Independent false clicks create a detector-count tradeoff for the one-arm receiver. [Noise](science/detector-noise.md) |
+| What changes with detector imperfections? | Uniform pure loss multiplies sign contrast by the probability that all photons survive. The [one-arm noise calculation](science/detector-noise.md) gives exact finite scores. The [general bound](science/noisy-converse.md) fixes the optimal decay exponent. The optimal constant for finite positive limits of both M/N² and N²d remains open. |
 
 The model charges every prepared copy and each measured spatial output mode or equivalent time bin. The two input paths share an internal optical mode, the total photon number is supplied, and the relative phase reference is calibrated. Across-copy classical adaptation is allowed.
 

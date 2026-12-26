@@ -81,5 +81,49 @@
       "one_arm_contrast": 0.88266912,
       "critical_limit": 0.8824969
     }
+  ],
+  "noisy_patterns": {
+    "phase_and_network_cases": 40,
+    "refinement_cases": 20,
+    "max_signed_error": "1.94e-16",
+    "two_photon_tv_with_or_without_idle_port": "7/8"
+  },
+  "noisy_decay": [
+    {
+      "photons": 100,
+      "mode_budget": 250,
+      "fanout_bins": 249,
+      "negative_log_contrast_over_F": 0.951725
+    },
+    {
+      "photons": 400,
+      "mode_budget": 2000,
+      "fanout_bins": 1999,
+      "negative_log_contrast_over_F": 0.977571
+    },
+    {
+      "photons": 1600,
+      "mode_budget": 16000,
+      "fanout_bins": 15999,
+      "negative_log_contrast_over_F": 0.989351
+    },
+    {
+      "photons": 100,
+      "mode_budget": 1000,
+      "fanout_bins": 500,
+      "negative_log_contrast_over_F": 0.948766
+    },
+    {
+      "photons": 400,
+      "mode_budget": 8000,
+      "fanout_bins": 4000,
+      "negative_log_contrast_over_F": 0.974686
+    },
+    {
+      "photons": 1600,
+      "mode_budget": 64000,
+      "fanout_bins": 32000,
+      "negative_log_contrast_over_F": 0.987421
+    }
   ]
 }

@@ -1,23 +1,25 @@
 # NOON Threshold Readout
 
-> A sharp detector-mode and copy tradeoff for sign discrimination of known-N optical NOON states with passive optics, vacuum inputs, and terminal threshold detection.
+> Recover the sign of a known-N two-path optical superposition with a static passive interferometer, vacuum auxiliary inputs and terminal on/off detectors. Each new trial consumes a fresh copy. Classical adaptation between trials is allowed.
 
 ## Scientific results
 
-- [Repository overview](README.md): headline result, experiment, and reproduction.
-- [Scientific reading map](science/README.md): motivation and proof dependencies.
-- [Optical model](science/model.md): orthogonal optical columns, coherent number amplitudes, click aggregation, and total variation.
-- [Sharp quadratic window](science/critical-window.md): optimal total variation approaches exp(-1/(4 alpha)) when M/N^2 approaches alpha > 0. Equal-prior success is (1+TV)/2.
-- [Uniform detector and copy law](science/uniform-bounds.md): the optimum scales as -log TV = Theta(min(N,N^2/M)); the copy law includes across-shot classical feedback.
-- [One-arm receiver](science/construction.md): balanced splitter, one-arm fanout, exact signed-occupancy recurrence, and an all-shot parity decoder.
-- [Optimality structure](science/stability.md): near-equality geometry for the complex optical overlaps.
-- [Detector noise](science/detector-noise.md): uniform transmission scales the complete sign difference by eta^N; the false-click formula and associated design optimization apply to the one-arm receiver.
+- [Repository overview](README.md) introduces the experiment, performance and reproduction.
+- [Scientific reading map](science/README.md) connects the physical assumptions to the proofs.
+- [Optical model](science/model.md) defines the two columns, coherent number amplitudes, click aggregation and total variation.
+- [Sharp ideal window](science/critical-window.md) gives optimum total variation exp(−1/(4α)) in the limit M/N² → α > 0. Equal-prior success is (1 + TV)/2.
+- [Ideal detector and copy law](science/uniform-bounds.md) proves −log TV = Θ(min(N, N²/M)) and bounds adaptive copy costs.
+- [One-arm receiver](science/construction.md) implements the balanced splitter, one-arm fanout, signed occupancy recurrence and parity decoder.
+- [Ideal optimality structure](science/stability.md) characterizes the optical overlaps near equality.
+- [Detector noise](science/detector-noise.md) derives the uniform transmission factor η^N and the finite one-arm contrast at independent dark probability d per detector.
+- [Optimal noisy readout](science/noisy-converse.md) gives the leading exponent of TV divided by η^N when M/N → ∞, d → 0 and max(N²/M, N√d) → ∞. It is N²/(4M) + 2Md up to M = N/√(8d), then N√(2d). This concerns one-shot discrimination. The finite positive limits of N²d and M/N² leave the noisy optimal constant open.
+- [A bounded number of repetitions](science/noisy-converse.md#when-does-a-fixed-shot-budget-suffice) suffices exactly when all three conditions hold together. These conditions are M = Ω(N²), d = O(1/N²) and 1 − η = O(1/N) for any fixed error strictly between zero and one half.
 
-## Study, attribution, and verification
+## Study, attribution and verification
 
-- [Learning route](learning/README.md): optical multiplexing from Miatto, Safari, and Boyd, and Fourier occupation readout from Kotowski and coauthors.
-- [Photonic-cycle comparison](science/cycle-comparison.md): common collision mechanisms and the distinct sharp results for NOON total variation and cycle Fisher information.
-- [Thirty project milestones](learning/MILESTONES.md): detector basics, optical interference, construction, converse, and imperfect readout.
-- [Related work](references/RELATED_WORK.md): inherited detector and Poisson laws, phase-estimation comparisons, and novelty scope.
-- [Structured sources](references/SOURCES.json): persistent identifiers and reading scopes.
-- [Verifier guide](verification/README.md): runnable microscopic and asymptotic checks; mathematical proofs determine the universal claims.
+- [Learning route](learning/README.md) starts from optical multiplexing in Miatto, Safari and Boyd and gives a [two-photon noise example](learning/MIATTO_SAFARI_BOYD_BRIDGE.md#when-a-dark-click-changes-the-decision).
+- [Photonic-cycle comparison](science/cycle-comparison.md) connects the collision mechanisms and distinguishes NOON total variation from cycle Fisher information.
+- [Thirty project milestones](learning/MILESTONES.md) cover detector basics, optical interference, construction, converse and imperfect readout.
+- [Related work](references/RELATED_WORK.md) compares detector and Poisson laws, phase estimation and parity inference.
+- [Structured sources](references/SOURCES.json) gives persistent identifiers and reading scopes.
+- [Verifier guide](verification/README.md) explains how to reproduce the finite optical and asymptotic checks. The uniform claims rely on the mathematical proofs.
