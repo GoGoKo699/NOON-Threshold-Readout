@@ -23,3 +23,9 @@
 - [Related work](references/RELATED_WORK.md) compares detector and Poisson laws, phase estimation and parity inference.
 - [Structured sources](references/SOURCES.json) gives persistent identifiers and reading scopes.
 - [Verifier guide](verification/README.md) explains how to reproduce the finite optical and asymptotic checks. The uniform claims rely on the mathematical proofs.
+
+## Using both click counts to correct parity
+
+[Result, assumptions and limitations](science/two-arms.md) · [Worked question](learning/README.md) · [Finite check](verification/check_two_arms.py)
+
+Suppose the detector registers one more click than the total number of supplied photons. Which arm is more likely to have generated the extra click? Work out the score for a one-click deficit as well.
