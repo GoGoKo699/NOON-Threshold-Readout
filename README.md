@@ -20,6 +20,10 @@ With a static passive interferometer, vacuum inputs, and ideal threshold detecto
 
 A balanced beam splitter followed by uniform fanout on **one** output arm attains the limit. Count clicks in that arm and use their parity, together with the known parity of N, to report a sign on every shot. The upper bound allows arbitrary static optical mixing and the full click pattern. An ideal number-resolving detector can read the parity directly after the two-port mixer.
 
+## Using both click counts to correct parity
+
+At one dark event per quadratic detector budget on average, a two-arm receiver retains more than 0.346 of the loss-normalized contrast. The best uniform one-arm parity design retains about 0.243. [Proof and example](science/two-arms.md)
+
 ## Reading guide
 
 | Question | Result |
